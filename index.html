@@ -115,6 +115,10 @@
 </style>
 </head>
 <body>
+    <audio id="bgMusic" autoplay loop>
+  <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_65e0e6a3de.mp3?filename=hacker-ambient-110123.mp3" type="audio/mpeg">
+  Browser kamu tidak mendukung audio tag.
+</audio>
   <div class="wrap">
     <div class="card" role="main" aria-label="BixID professional fake hack">
       <!-- LEFT: terminal -->
@@ -196,17 +200,31 @@
           <div class="info-card small muted">
             • Ini hanya visual — tidak mengakses apa pun.<br>
             • Gunakan untuk thumbnail, demo, atau estetika konten.<br>
-            • Jangan menyalahgunakan untuk mengancam/menakut-nakuti.
+         
           </div>
         </div>
       </div>
 
-      <div class="foot">BixID · visual demo — dibuat untuk estetika. 2025</div>
+      <div class="foot">BixID · visual Crack — dibuat. 2025</div>
     </div>
   </div>
-
 <script>
-/* BixID — professional fake hack (visual only)
+  const bgMusic = document.getElementById("bgMusic");
+
+  // coba paksa play otomatis
+  window.addEventListener("load", ()=>{
+    bgMusic.play().then(()=>{
+      bgMusic.volume = 0.6; // volume default
+    }).catch(()=>{
+      // kalau autoplay diblokir, baru tunggu interaksi
+      document.body.addEventListener("click", ()=>{
+        bgMusic.play();
+      }, {once:true});
+    });
+  });
+</script>
+<script>
+/* BixID —  (visual only)
    Operator: BixID
    Target: Dinda Nismara
    DISCLAIMER: purely simulated. do not use for illegal activity.
@@ -359,4 +377,5 @@ drawMatrix();
 
 </script>
 </body>
+
 </html>
